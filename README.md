@@ -10,236 +10,123 @@
 |        ██    ██    ██ ██    ██     ██  ██  ██ ██   ██ ██  ██ ██   |
 |   ███████    ██    ██  ██████      ██      ██ ██   ██ ██   ████   |
 |                                                                   |
-|   [ DISA STIG Specialist ]          CLEARANCE: SECRET             |
+|   [ System hardening ]  [ AI security ]  [ Cloud security ]       |
 |   "I STIG. You STIG. We all STIG for DISA STIG."                  |
 +===================================================================+
 ```
 
-<div align="center">
-
-![Visitors](https://visitor-badge.laobi.icu/badge?page_id=TheSTIGMan.TheSTIGMan&style=for-the-badge)
-![Followers](https://img.shields.io/github/followers/TheSTIGMan?style=for-the-badge&logo=github&color=00ff00&labelColor=0d1117)
-![Certifications](https://img.shields.io/badge/CERTS-7-00C7B7?style=for-the-badge&logo=hackthebox&logoColor=white&labelColor=0d1117)
-![Status](https://img.shields.io/badge/SYSTEMS-HARDENED-success?style=for-the-badge&logo=linux&logoColor=white&labelColor=0d1117)
-
-</div>
-
----
-
-```bash
-root@TheSTIGMan:~$ cat about.me
-```
+**[Projects](#featured-projects)** · **[Hardening lab](#hardening-lab)** · **[Experience](#experience)** · **[Certifications](#certifications)** · **[Skills](#skills)** · **[Contact](#contact)**
 
 ```plaintext
 ┌─[root@TheSTIGMan]─[~]
 └──╼ $ cat about.me
 
 Callsign ........ TheSTIGMan
-Role ............ Cybersecurity Engineer
-Education ....... BS Cybersecurity & Information Assurance — WGU
-                  MS Aviation Cybersecurity — ERAU (In Progress)
-Background ...... Former military aircraft maintenance technician —
-                  brings hardware-level systems thinking to cyber compliance
-Specialty ....... DISA STIG implementation, Linux hardening, blue team ops
-
-Current Mission:
-  ├── STIG automation & compliance validation
-  ├── RHEL/Ubuntu hardening at scale
-  ├── Security configuration baselines
-  └── Clearance: SECRET
-
-> I harden systems for a living. STIG by STIG, control by control.
+Role ............ Security analyst moving into security engineering
+Background ...... U.S. Air Force veteran, former F-16 crew chief
+Education ....... BS Cybersecurity & Information Assurance, WGU
+                  Master's in Aviation Cybersecurity, ERAU (in progress)
+Focus ........... DISA STIG hardening, AI security, cloud security
 ```
 
----
+## Start here
 
-<details>
-<summary><b>🏆 Certifications & Credentials</b></summary>
-<br>
+| If you want to see | Open this |
+|---|---|
+| My main project | [STIG Man AI v2](https://github.com/TheSTIGMan/stig-man-ai-v2-showcase) |
+| Something you can try right now | [Fun RAG, live in your browser](https://fun-rag.duckdns.org/) |
+| Hands-on hardening with scan evidence | [RHEL 8 STIG and vulnerability report](RHEL8STIG_VulnerabilityReport/RHEL8%20STIG%20and%20Vulnerability%20Report.md) |
+
+## Featured projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/TheSTIGMan/stig-man-ai-v2-showcase"><img src="assets/stig-man-ai-v2.png" alt="STIG Man AI v2 showing the closest Ubuntu rules for the question How do I secure SSH?"></a>
+
+### [STIG Man AI v2](https://github.com/TheSTIGMan/stig-man-ai-v2-showcase)
+
+Ask a security question in plain English and get the matching official DISA rules. The AI explains the rule you pick, with the official text shown below it to check against.
+
+Covers 452 rules across Ubuntu 24.04 and Windows 11. Search was tested on 24 questions with known answers.
+
+<sub>Python, FastAPI, React, sentence embeddings, pytest, Playwright</sub>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/TheSTIGMan/RAG-Quest-showcase"><img src="assets/fun-rag.png" alt="Fun RAG home screen with the first stage of the pizza town map"></a>
+
+### [Fun RAG](https://github.com/TheSTIGMan/RAG-Quest-showcase)
+
+A browser game that teaches how AI search over private documents works and how attackers go after it, in 11 short stages.
+
+Includes a live demo with role-based access, a prompt-injection filter and a poisoned-document check. [Play it](https://fun-rag.duckdns.org/).
+
+<sub>Python, FastAPI, React, ChromaDB, Docker, Traefik</sub>
+
+</td>
+</tr>
+</table>
+
+More tools: [SentinelBrief](https://github.com/TheSTIGMan/sentinelbrief-showcase) (threat-intel briefings), [Barnacles](https://github.com/TheSTIGMan/barnacles) (dependency scanner), [SANS AUP Policy Assistant](https://github.com/TheSTIGMan/SANS_AUP_RAG-showcase) (local policy Q&A) and [Blackbox](https://github.com/TheSTIGMan/blackbox-showcase) (SOC training simulator).
+
+Most project repos are showcases: they hold the write-up, and the source code is private.
+
+## Hardening lab
+
+### [RHEL 8 STIG hardening and vulnerability remediation](RHEL8STIG_VulnerabilityReport/RHEL8%20STIG%20and%20Vulnerability%20Report.md)
+
+Lab project on an Azure VM. I applied DISA STIG settings, ran authenticated Tenable Nessus scans, patched the findings and scanned again.
+
+| Scan stage | Critical | High |
+|---|---|---|
+| First scan | 3 | 34 |
+| Patched, before reboot | Not listed | 6 |
+| Patched, after reboot | **0** | **1** |
+
+The report also covers a failed-login investigation using KQL in Microsoft Sentinel.
+
+## Experience
+
+**Log(N) Pacific, cybersecurity**<br>
+Tenable vulnerability scanning, PowerShell remediation, DISA STIG audits, system hardening and SIEM analysis.
+
+**SkillBridge, ServiceNow**<br>
+Incident workflows and role administration.
+
+**U.S. Air Force, F-16 crew chief**<br>
+Maintained mechanical systems, including tires and brakes, with technical-order accountability.
+
+## Certifications
+
+| Certification | Issuer | Proof |
+|---|---|---|
+| PenTest+ | CompTIA | [Verify PenTest+](https://www.credly.com/badges/d4a28139-7d55-40b1-9057-9b977c25c225/public_url) |
+| CySA+ | CompTIA | [Verify CySA+](https://www.credly.com/badges/43292f0c-7ed7-4daa-8ce2-a1f9563540fc/public_url) |
+| Security+ | CompTIA | [Verify Security+](https://www.credly.com/badges/b9f117ef-a9a2-44e7-b7b2-4aa325b2343b/public_url) |
+| Network+ | CompTIA | [Verify Network+](https://www.credly.com/badges/7be6e919-884d-487c-a29a-614fd6789be2/public_url) |
+| A+ | CompTIA | [Verify A+](https://www.credly.com/badges/cfaa55a3-22f0-4055-b61e-1121474c5747/public_url) |
+| Azure AI Fundamentals (AI-900) | Microsoft | [Verify AI-900](https://learn.microsoft.com/api/credentials/share/en-us/DanielAvila-3677/910A3B96BB6CE56?sharingId=9D0A6C3B1827A572) |
+| Practical Help Desk Associate | TCM Security | [Verify PHDA](https://certified.tcm-sec.com/ffe00ac9-ef0c-4673-af71-0d0780364bff#acc.mGEvp96y) |
+
+## Skills
+
+| Area | What I use |
+|---|---|
+| Hardening | DISA STIGs, RHEL, Ubuntu, Windows, PowerShell |
+| Detection | Microsoft Sentinel, KQL, Microsoft Defender |
+| Vulnerability management | Tenable Nessus, authenticated scans |
+| AI security | RAG, prompt-injection defense, local models in LM Studio |
+| Cloud | Microsoft Azure |
+
+**How I build:** I make these apps with AI coding tools, mainly Claude Code.
+
+## Contact
 
 ```bash
-root@TheSTIGMan:~$ ls -lh ~/.credentials/*.badge
+root@TheSTIGMan:~$ connect --linkedin
 ```
 
-<div align="center">
-
-<!-- CompTIA Certifications -->
-<a href="https://www.credly.com/badges/d4a28139-7d55-40b1-9057-9b977c25c225/public_url" title="Verify CompTIA PenTest+ on Credly">
-  <img src="https://images.credly.com/images/c7ac176b-15a3-4726-827a-e8cee8fe44dc/blob" alt="CompTIA PenTest+" width="120"/>
-</a>
-<a href="https://www.credly.com/badges/43292f0c-7ed7-4daa-8ce2-a1f9563540fc/public_url" title="Verify CompTIA CySA+ on Credly">
-  <img src="https://images.credly.com/size/680x680/images/dcd99b5b-da24-40a6-9364-62126d590c37/blob" alt="CompTIA CySA+" width="120"/>
-</a>
-<a href="https://www.credly.com/badges/b9f117ef-a9a2-44e7-b7b2-4aa325b2343b/public_url" title="Verify CompTIA Security+ on Credly">
-  <img src="https://images.credly.com/size/680x680/images/80d8a06a-c384-42bf-ad36-db81bce5adce/blob" alt="CompTIA Security+" width="120"/>
-</a>
-<a href="https://www.credly.com/badges/7be6e919-884d-487c-a29a-614fd6789be2/public_url" title="Verify CompTIA Network+ on Credly">
-  <img src="https://images.credly.com/size/680x680/images/c70ba73e-3c8a-46fa-9d60-4a9af94ad662/blob" alt="CompTIA Network+" width="120"/>
-</a>
-<a href="https://www.credly.com/badges/cfaa55a3-22f0-4055-b61e-1121474c5747/public_url" title="Verify CompTIA A+ on Credly">
-  <img src="https://images.credly.com/size/680x680/images/f6d62c5d-1e1d-4de6-92ee-8dc8c80b1c7b/blob" alt="CompTIA A+" width="120"/>
-</a>
-
-<br><br>
-
-<!-- TCM Security & Microsoft Certifications -->
-<a href="https://certified.tcm-sec.com/ffe00ac9-ef0c-4673-af71-0d0780364bff#acc.mGEvp96y" title="Verify TCM Security PHDA">
-  <img src="https://api.accredible.com/v1/frontend/credential_website_embed_image/badge/141019420" alt="TCM Security Practical Help Desk Associate" width="120"/>
-</a>
-<a href="https://learn.microsoft.com/api/credentials/share/en-us/DanielAvila-3677/910A3B96BB6CE56?sharingId=9D0A6C3B1827A572" title="Verify Microsoft Azure AI Fundamentals">
-  <img src="https://images.credly.com/images/0ff13db7-4089-4287-a23c-114cac456425/converted20260107-30-x01y1x.png" alt="Microsoft Azure AI Fundamentals" width="120"/>
-</a>
-
-</div>
-
-<br>
-
-| Certification | Vendor | Domain | Status |
-|---------------|--------|--------|--------|
-| **PenTest+** | CompTIA | Penetration Testing | ✅ Active |
-| **CySA+** | CompTIA | Cybersecurity Analysis | ✅ Active |
-| **Security+** | CompTIA | Security Fundamentals | ✅ Active |
-| **Network+** | CompTIA | Networking | ✅ Active |
-| **A+** | CompTIA | IT Fundamentals | ✅ Active |
-| **Practical Help Desk Associate** | TCM Security | Help Desk Operations | ✅ Active |
-| **Azure AI Fundamentals (AI-900)** | Microsoft | Cloud AI | ✅ Active |
-| **Linux+ · PJPT · RHCSA** | CompTIA / TCM / Red Hat | Linux & Pentest | 🔄 In Progress |
-
-</details>
-
----
-
-<details>
-<summary><b>🔐 Featured Projects</b></summary>
-<br>
-
-```
-drwxr-xr-x  TheSTIGMan/linux-stig-automation  [IN DEVELOPMENT]
-```
-**[linux-stig-automation](https://github.com/TheSTIGMan/linux-stig-automation)** — DISA STIG compliance automation for RHEL/Ubuntu.
-- Automated audit scripts covering 50+ STIG controls
-- Before/after compliance reporting with evidence capture
-- Remediation playbooks with rollback capability
-
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnu-bash&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat&logo=ansible&logoColor=white)
-
----
-
-```
-drwxr-xr-x  TheSTIGMan/rhel8-STIG_hardening-vulnerability-report  [COMPLETE]
-```
-**[rhel8-STIG_hardening-vulnerability-report](https://github.com/TheSTIGMan/TheSTIGMan/blob/main/RHEL8STIG_VulnerabilityReport/RHEL8%20STIG%20and%20Vulnerability%20Report.md)** — RHEL 8 hardening + Tenable scan + KQL investigation.
-- DISA STIG compliance scan and remediation for RHEL 8
-- Authenticated vulnerability scan via Tenable
-- Failed-login investigation built with KQL
-
-![RHEL](https://img.shields.io/badge/RHEL-EE0000?style=flat&logo=redhat&logoColor=white)
-![Nessus](https://img.shields.io/badge/Tenable_Nessus-00417B?style=flat&logo=tenable&logoColor=white)
-![KQL](https://img.shields.io/badge/KQL-0078D4?style=flat&logo=microsoftazure&logoColor=white)
-
----
-
-```
-drwxr-xr-x  TheSTIGMan/STIG-GPT-Windows-11  [COMPLETE]
-```
-**[STIG GPT (Windows 11)](STIG%20GPT%20Windows%2011/STIG%20GPT%20Windows%2011.md)** — Custom GPT tutor for Windows 11 STIG education.
-- Explains complex STIG rules in plain English
-- Pulls live data from stigaview.com for accuracy
-- Teaches what each control does, why it matters, and how to fix it
-
-![GPT](https://img.shields.io/badge/Custom_GPT-412991?style=flat&logo=openai&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows_11-0078D4?style=flat&logo=windows&logoColor=white)
-
----
-
-```
-drwxr-xr-x  TheSTIGMan/vulnerability-audits-remediation  [COMPLETE]
-```
-**[vulnerability-audits-remediation](https://github.com/TheSTIGMan/vulnerability-audits-remediation/blob/main/VulnerabilityAssessmentRemediationReportDA-01.md)** — Tenable Nessus vulnerability audits.
-- Authenticated and unauthenticated Nessus scans
-- Documented findings with remediation steps
-- Reproducible assessment methodology
-
-![Nessus](https://img.shields.io/badge/Tenable_Nessus-00417B?style=flat&logo=tenable&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-
-</details>
-
----
-
-<details>
-<summary><b>⚙️ Skills & Tools</b></summary>
-<br>
-
-```ini
-[Operating_Systems]
-Linux_Distros = RHEL, CentOS, Ubuntu, Debian
-
-[Security_&_Compliance]
-Standards = DISA STIGs, CIS Benchmarks, NIST 800-53
-
-[Scripting_&_Automation]
-Languages = Bash, Python
-
-[Security_Tools]
-Tools = Tenable Nessus, Microsoft Defender, Microsoft Sentinel, KQL
-
-[Blue_Team_Operations]
-Skills = Threat detection, log analysis, incident response
-
-[Aviation_Cybersecurity]
-Focus = In Progress
-Context = MS Aviation Cybersecurity (ERAU, in progress) | Military aircraft maintenance background
-```
-
-<div align="center">
-
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![Red Hat](https://img.shields.io/badge/Red%20Hat-EE0000?style=flat&logo=redhat&logoColor=white)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat&logo=ubuntu&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnu-bash&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Nessus](https://img.shields.io/badge/Nessus-00417B?style=flat&logo=tenable&logoColor=white)
-![Sentinel](https://img.shields.io/badge/Sentinel-0078D4?style=flat&logo=microsoftazure&logoColor=white)
-
-</div>
-
-</details>
-
----
-
-## 📬 Establish Connection
-
-```bash
-root@TheSTIGMan:~$ netcat -lv contact_methods
-listening on [any] 31337 ...
-```
-
-<div align="center">
-
-| Protocol | Address | Status |
-|----------|---------|--------|
-| 💼 LinkedIn | [Connect with me](https://www.linkedin.com/in/avdaniel/) | `LISTENING` |
-| 📧 Email | [YOUR-EMAIL-HERE](mailto:YOUR-EMAIL-HERE) | `LISTENING` |
-| 🌐 Portfolio | [Visit site](YOUR-PORTFOLIO-HERE) | `LISTENING` |
-| 💬 GitHub | [@TheSTIGMan](https://github.com/TheSTIGMan) | `ACTIVE` |
-
-</div>
-
----
-
-<div align="center">
-
-```
-+=======================================+
-|  Connection closed by remote host.    |
-|  Session terminated successfully.     |
-|  All STIG controls verified.          |
-+=======================================+
-```
-
-<sub>Last login: System hardened | SYSTEMS: HARDENED | Clearance: ACTIVE</sub>
-
-</div>
+[linkedin.com/in/avdaniel](https://www.linkedin.com/in/avdaniel/)
