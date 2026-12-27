@@ -34,7 +34,7 @@ Focus ........... DISA STIG hardening, AI security, cloud security
 | If you want to see | Open this |
 |---|---|
 | My main project | [STIG Man AI v2](https://github.com/TheSTIGMan/stig-man-ai-v2-showcase) |
-| Something you can try right now | [Fun RAG, live in your browser](https://fun-rag.duckdns.org/) |
+| Cloud and AI security work on Azure | [Azure RAG Helpdesk Chatbot](https://github.com/TheSTIGMan/azure-rag-helpdesk-chatbot) |
 | Hands-on hardening with scan evidence | [RHEL 8 STIG and vulnerability report](RHEL8STIG_VulnerabilityReport/RHEL8%20STIG%20and%20Vulnerability%20Report.md) |
 
 ## Featured projects
@@ -56,15 +56,15 @@ Covers 452 rules across Ubuntu 24.04 and Windows 11. Search was tested on 24 que
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/TheSTIGMan/RAG-Quest-showcase"><img src="assets/fun-rag.png" alt="Fun RAG home screen with the first stage of the pizza town map"></a>
+<a href="https://github.com/TheSTIGMan/azure-rag-helpdesk-chatbot"><img src="assets/azure-rag-chatbot.png" alt="Azure RAG Helpdesk Chatbot answering a password length question and naming the source file"></a>
 
-### [Fun RAG](https://github.com/TheSTIGMan/RAG-Quest-showcase)
+### [Azure RAG Helpdesk Chatbot](https://github.com/TheSTIGMan/azure-rag-helpdesk-chatbot)
 
-A browser game that teaches how AI search over private documents works and how attackers go after it, in 11 short stages.
+A lab chatbot that answers IT helpdesk questions from ten fictional policy files and names the source file. If the files don't have the answer, it says so.
 
-Includes a live demo with role-based access, a prompt-injection filter and a poisoned-document check. [Play it](https://fun-rag.duckdns.org/).
+Uses a managed identity for Azure OpenAI and an IP allow rule. The [report](https://github.com/TheSTIGMan/azure-rag-helpdesk-chatbot/blob/main/docs/report.md) covers test results and known security gaps. Based on a LogN Pacific / Cyber Range community design.
 
-<sub>Python, FastAPI, React, ChromaDB, Docker, Traefik</sub>
+<sub>Python, Flask, Azure AI Search, Azure OpenAI, App Service</sub>
 
 </td>
 </tr>
